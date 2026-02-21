@@ -1,0 +1,13 @@
+
+
+1-text -> {p , h1->h6 , b , sup ,sub ...} -> list {ol - ul - dl}
+2-image 
+3- linkes {anchors}
+
+style= "key : value ; key2 : value2 ; "
+
+grouping tags { div , span }
+
+semantic tags
+
+table

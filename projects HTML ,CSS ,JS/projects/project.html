@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            background-color: brown;
+            margin: auto;
+            display: flex;
+            width: 99%;
+        }
+
+        .card {
+            width: 25%;
+            border: 1px solid #ccc;
+            text-align: center;
+            padding: 10px;
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+        }
+
+        .card input:hover {
+            background-color: rgb(76, 218, 76);
+        }
+
+        .card:hover {
+            background-color: aqua;
+        }
+
+        .nav {
+            background-color: #aaa0a0;
+            padding: 10px;
+        }
+
+        .link li a {
+
+            text-decoration: none;
+            font-size: 20px;
+            margin-left: 20px;
+            text-transform: capitalize;
+
+
+
+        }
+
+        .link {
+            list-style: none;
+            display: flex;
+            /* يخلي اللينكات جنب بعض */
+            justify-content: flex-end;
+        }
+        .nav ul li a:hover {
+        color: white;
+        text-shadow: 1px 1px 1px red;
+        }
+
+
+
+
+
+
+
+
+
+    </style>
+
+</head>
+
+<body>
+    <div class="nav">
+        <nav>
+            <ul class="link">
+                <li><a href="">home</a></li>
+                <li><a href="">about</a></li>
+                <li><a href="">login</a></li>
+            </ul>
+        </nav>
+    </div>
+    <div class="container">
+        <div class="card">
+            <img src="../OIP.webp" alt="">
+            <h2>protrait</h2>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sunt, provident. Lorem ipsum dolor sit amet
+                consectetur adipisicing elit. Deserunt, necessitatibus.</p>
+            <input type="button" value="details">
+        </div>
+        <div class="card">
+            <img src="../OIP.webp" alt="">
+            <h2>protrait</h2>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sunt, provident. Lorem ipsum dolor sit amet
+                consectetur adipisicing elit. Deserunt, necessitatibus.</p>
+            <input type="button" value="details">
+        </div>
+        <div class="card">
+            <img src="../OIP.webp" alt="">
+            <h2>protrait</h2>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sunt, provident. Lorem ipsum dolor sit amet
+                consectetur adipisicing elit. Deserunt, necessitatibus.</p>
+            <input type="button" value="details">
+        </div>
+        <div class="card">
+            <img src="../OIP.webp" alt="">
+            <h2>protrait</h2>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sunt, provident. Lorem ipsum dolor sit amet
+                consectetur adipisicing elit. Deserunt, necessitatibus.</p>
+            <input type="button" value="details">
+        </div>
+    </div>
+</body>
+
+</html>

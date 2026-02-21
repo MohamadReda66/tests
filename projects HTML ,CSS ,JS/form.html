@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>from</h1>
+    <form action="" method="get"><!-- get ده بتظهر فى URL انما POST العكس-->
+        <div>
+            <label>username</label>
+            <input type="text" name="username" placeholder="Mohamed Reda" value="mohamed" readonly>
+        </div>
+        <br>
+        <div>
+            <label>password</label>
+            <input type="password" required placeholder="password" value="123427RF" name="pas" disabled>
+            <br>
+            <label for="">color</label>
+            <input type="color">
+            <br>
+            <input type="range" min="0" max="10" step="2" value="0">
+            <br>
+            <label for="">number</label>
+            <input type="number" min="10" max="100" step="10">
+            <br>
+            <label for="book">choose book</label>
+            <select name="book" id="book">
+                <optgroup label="section1">
+                    <option value="1">book1</option>
+                    <option value="2">book2</option><!--value هنا بتبعت لى الباكايند-->
+                    <option value="3">book3</option>
+                </optgroup>
+                <optgroup label="section2">
+                    <option value="1">book1</option>
+                    <option value="2">book2</option><!--value هنا بتبعت لى الباكايند-->
+                    <option value="3">book3</option>
+                </optgroup>
+            </select>
+            <br>
+            <label for="">upload</label>
+            <input type="file">
+
+        </div>
+        <br>
+        <INput type="reset">
+        <input type="submit" value="save">
+
+    </form>
+
+</body>
+
+</html>

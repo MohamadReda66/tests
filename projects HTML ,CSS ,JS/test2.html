@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fokir</title>
+  <style>
+    *{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== HERO ===== */
+.hero{
+  height: 100vh;
+  background-image: url("slider-02.jpg"); /* غير اسم الصورة */
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  color: white;
+ 
+}
+
+/* overlay */
+.hero::after{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0,0,0,0.7);
+}
+
+
+/* ===== NAVBAR ===== */
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+  position: relative;
+  z-index:2;
+}
+
+.logo{
+  color: #ff305b;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* menu */
+.menu{
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  
+}
+
+.menu li{
+ 
+  font-size: 15px;
+}
+
+.menu li:hover,
+.menu .active{
+  color: #ff305b;
+}
+
+/* ===== HERO CONTENT ===== */
+.hero-content{
+  height: calc(100vh - 80px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.hero-content h3{
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.hero-content h1{
+  font-size: 60px;
+  color: #ff305b;
+  margin-bottom: 10px;
+}
+
+.hero-content p{
+  font-size: 20px;
+}
+
+  </style>
+</head>
+<body>
+
+<header class="hero">
+  <nav class="navbar">
+    <div class="logo">Fokir</div>
+
+    <ul class="menu">
+      <li class="active">Home</li>
+      <li>About</li>
+      <li>Services</li>
+      <li>Portfolio</li>
+      <li>Testimonial</li>
+      <li>Blog</li>
+      <li>Contact</li>
+    </ul>
+  </nav>
+
+  <div class="hero-content">
+    <h3>Hello i'm</h3>
+    <h1>ALEX SMITH</h1>
+    <p>Professional Web Developer</p>
+  </div>
+</header>
+
+</body>
+</html>
